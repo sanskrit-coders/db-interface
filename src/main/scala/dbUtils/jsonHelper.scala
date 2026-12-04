@@ -1,6 +1,5 @@
 package dbUtils
 
-import dbSchema.archive.{FileInfo, ItemInfo, ItemMetadata}
 import dbSchema.common.{NamedEntity, ScriptRendering, Text}
 import dbSchema.dcs.{DcsBook, DcsChapter, DcsOldBook, DcsSentence}
 import dbSchema.dictionary._
@@ -29,11 +28,6 @@ class JsonHelper {
         classOf[DcsOldBook],
         classOf[DcsChapter],
         classOf[DcsSentence],
-
-        // archive/*.scala
-        classOf[ItemInfo],
-        classOf[ItemMetadata],
-        classOf[FileInfo],
 
         // grammar/*.scala
         classOf[SupVibhakti],
